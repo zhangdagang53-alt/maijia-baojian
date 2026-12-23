@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#13251d">
+  <meta name="format-detection" content="telephone=no">
+  <title>麦家小馆 · 包间预订｜北区三店</title>
+  <meta name="description" content="麦家小馆北区三店包间预订：常营华联店、苏州街店、通州保利店。选门店、日期、15分钟一档的到店时间，提交预约意向，门店确认留包。">
+  <meta property="og:title" content="麦家小馆 · 包间预订｜北区三店">
+  <meta property="og:description" content="好时光，值得一间包间。三店可选，15分钟一档，选个舒服的时间来吃饭。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-fire.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2313251d'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='serif' font-size='38' fill='%23e0b36a'%3E麦%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#booking">跳到预订表单</a>
+
+  <div class="site-shell">
+    <header class="site-head" aria-label="页头">
+      <a class="brand" href="#top" aria-label="麦家小馆 包间预订首页">
+        <span class="brand-seal" aria-hidden="true">麦</span>
+        <span class="brand-word">
+          <strong>麦家小馆</strong>
+          <small>MAIJIA · PRIVATE TABLE</small>
+        </span>
+      </a>
+      <button class="text-btn" id="shareTop" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.8 7.2M12 3l4.2 4.2M5 12.5v6a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>
+        分享给朋友
+      </button>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-veil" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <p class="hero-kicker"><span class="hero-kicker-line"></span> 北区三店 · 包间预订</p>
+          <h1 id="hero-title">好时光，<br>值得一间<em>包间</em>。</h1>
+          <p class="hero-sub">鲜羊肉烧烤 · 西北名吃 · 精酿<br>朋友小聚，家人团圆，把想见的人约齐。</p>
+          <div class="hero-actions">
+            <a class="btn btn-ember" href="#booking">预订包间 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-line" href="#stores">三店地址</a>
+          </div>
+          <p class="hero-note">
+            <span class="note-dot" aria-hidden="true"></span>
+            15 分钟一档 · 选个舒服的时间到店
+          </p>
+        </div>
+        <p class="hero-credit">图片为聚餐氛围参考</p>
+        <div class="hero-seal" aria-hidden="true"><span>麦</span><small>家常<br>人情</small></div>
+      </section>
+
+      <!-- quick facts -->
+      <section class="facts" aria-label="预订亮点">
+        <div class="fact">
+          <span class="fact-num">3<small>店</small></span>
+          <span class="fact-label">北区门店<br>就近入席</span>
+        </div>
+        <div class="fact">
+          <span class="fact-num">15<small>分钟</small></span>
+          <span class="fact-label">到店时间<br>一档一选</span>
+        </div>
+        <div class="fact">
+          <span class="fact-num">1<small>次</small></span>
+          <span class="fact-label">提交意向<br>门店确认</span>
+        </div>
+      </section>
+
+      <!-- Stores -->
+      <section class="section stores" id="stores" aria-labelledby="stores-title">
+        <div class="section-head">
+          <p class="eyebrow"><span>01</span> 先选一家离你近的</p>
+          <h2 id="stores-title">北区三店，<em>就近入席。</em></h2>
+          <p class="section-lead">常营、苏州街、通州保利。<br>三家门店，同样的一桌热气。</p>
+        </div>
+
+        <div class="store-tabs" role="tablist" aria-label="选择门店">
+          <button class="store-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="storePanel" data-store="changying">常营华联店</button>
+          <button class="store-tab" type="button" role="tab" aria-selected="false" aria-controls="storePanel" data-store="suzhoujie">苏州街店</button>
+          <button class="store-tab" type="button" role="tab" aria-selected="false" aria-controls="storePanel" data-store="tongzhoubaoli">通州保利店</button>
+        </div>
+
+        <article class="store-card" id="storePanel" role="tabpanel" aria-live="polite">
+          <div class="store-topline">
+            <span class="store-number" id="storeNumber">01</span>
+            <span class="store-en" id="storeEn">CHANGYING</span>
+            <span class="store-area" id="storeArea">朝阳区</span>
+          </div>
+          <h3 class="store-name" id="storeName">常营华联店</h3>
+
+          <div class="store-location">
+            <span class="pin" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            </span>
+            <div>
+              <p class="store-address" id="storeAddress">朝阳区朝阳北路17号<br>华联常营购物中心西区1层</p>
+              <p class="store-landmark" id="storeLandmark">地铁6号线常营站 · 华联常营购物中心西区</p>
+            </div>
+          </div>
+
+          <div class="store-tags" aria-label="门店提示">
+            <span>午市</span><span>晚市</span><span>夜宵</span>
+            <span class="tag-muted" id="storeParking">停车以现场指引为准</span>
+          </div>
+
+          <div class="store-actions">
+            <a class="btn btn-dark btn-sm" id="storeNav" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 19-8-8 19-2.5-8.5L3 11Z"/></svg>
+              高德导航
+            </a>
+            <button class="btn btn-outline btn-sm" id="copyAddress" type="button">复制地址</button>
+            <button class="link-btn" id="bookThisStore" type="button">就订这家 <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="store-footnote">营业时段与包间安排以门店当日情况为准。</p>
+        </article>
+      </section>
+
+      <!-- Booking -->
+      <section class="section booking" id="booking" aria-labelledby="booking-title">
+        <div class="section-head">
+          <p class="eyebrow"><span>02</span> 把时间与人数交给我们</p>
+          <h2 id="booking-title">选个舒服的时间，<br><em>其他交给我们。</em></h2>
+          <p class="section-lead">填写约 1 分钟。提交后生成预约意向单，<br>复制发给门店，确认后留包。</p>
+        </div>
+
+        <form class="booking-card" id="bookingForm" novalidate>
+          <div class="form-store-line">
+            <span class="form-store-label">预订门店</span>
+            <strong id="formStoreName">常营华联店</strong>
+            <button type="button" class="link-btn" id="changeStore">更换</button>
+          </div>
+
+          <!-- Step 1: date -->
+          <fieldset class="form-block">
+            <legend><span class="step-no">1</span><span>到店日期</span><small>可选未来 30 天</small></legend>
+            <div class="date-scroller" id="dateList" role="group" aria-label="到店日期"></div>
+            <p class="field-hint" id="dateHint">建议提前预订；周末与夜宵时段更紧俏。</p>
+          </fieldset>
+
+          <!-- Step 2: time -->
+          <fieldset class="form-block">
+            <legend><span class="step-no">2</span><span>意向到店时间</span><small>15 分钟一档</small></legend>
+            <div class="period-tabs" id="periodTabs" role="tablist" aria-label="餐段">
+              <button type="button" role="tab" data-period="lunch" aria-selected="false">午市 <small>11:00–14:00</small></button>
+              <button type="button" role="tab" data-period="dinner" aria-selected="true" class="is-active">晚市 <small>17:00–21:00</small></button>
+              <button type="button" role="tab" data-period="late" aria-selected="false">夜宵 <small>21:00–00:30</small></button>
+            </div>
+            <div class="time-grid" id="timeGrid" role="group" aria-label="到店时间"></div>
+            <p class="field-hint" id="timeHint">夜宵 00:00 后的时段为所选日期次日凌晨。</p>
+            <p class="field-error" id="timeError" role="alert" hidden>请选择一个到店时间</p>
+          </fieldset>
+
+          <!-- Step 3: party -->
+          <fieldset class="form-block">
+            <legend><span class="step-no">3</span><span>用餐人数</span><small>含小朋友</small></legend>
+            <div class="people-row">
+              <div class="stepper" aria-label="用餐人数">
+                <button type="button" id="peopleMinus" aria-label="减少一位">−</button>
+                <output id="peopleValue" aria-live="polite">8</output>
+                <button type="button" id="peoplePlus" aria-label="增加一位">+</button>
+                <span class="people-unit">位</span>
+              </div>
+              <div class="quick-people" id="quickPeople" aria-label="常用人数">
+                <button type="button" data-people="6">6 人</button>
+                <button type="button" data-people="8">8 人</button>
+                <button type="button" data-people="10">10 人</button>
+                <button type="button" data-people="12">12 人</button>
+              </div>
+            </div>
+            <p class="field-hint" id="peopleHint">包间建议 6 人起；6 人以下会按当日包间余量尽力安排。</p>
+          </fieldset>
+
+          <!-- Step 4: room & occasion -->
+          <fieldset class="form-block">
+            <legend><span class="step-no">4</span><span>包间偏好与主题</span><small>选填</small></legend>
+            <div class="pref-label">包间偏好</div>
+            <div class="chip-row" id="roomChips" role="group" aria-label="包间偏好">
+              <button type="button" class="chip is-active" data-room="不限">不限</button>
+              <button type="button" class="chip" data-room="小包">小包</button>
+              <button type="button" class="chip" data-room="中包">中包</button>
+              <button type="button" class="chip" data-room="大包">大包</button>
+              <button type="button" class="chip" data-room="连台">连台</button>
+            </div>
+            <div class="pref-label">这次是</div>
+            <div class="chip-row" id="occasionChips" role="group" aria-label="用餐主题">
+              <button type="button" class="chip is-active" data-occasion="朋友小聚">朋友小聚</button>
+              <button type="button" class="chip" data-occasion="家庭聚餐">家庭聚餐</button>
+              <button type="button" class="chip" data-occasion="生日">生日</button>
+              <button type="button" class="chip" data-occasion="公司团建">公司团建</button>
+              <button type="button" class="chip" data-occasion="商务宴请">商务宴请</button>
+              <button type="button" class="chip" data-occasion="其他">其他</button>
+            </div>
+            <div class="pref-label">希望门店提前准备 <small>可多选</small></div>
+            <div class="chip-row extras-row" id="extrasChips" role="group" aria-label="希望提前准备的事项">
+              <button type="button" class="chip chip-light" data-extra="生日布置" aria-pressed="false">生日布置</button>
+              <button type="button" class="chip chip-light" data-extra="儿童椅" aria-pressed="false">儿童椅</button>
+              <button type="button" class="chip chip-light" data-extra="忌口/饮食要求" aria-pressed="false">忌口 / 饮食要求</button>
+              <button type="button" class="chip chip-light" data-extra="停车咨询" aria-pressed="false">停车咨询</button>
+              <button type="button" class="chip chip-light" data-extra="发票" aria-pressed="false">发票</button>
+            </div>
+          </fieldset>
+
+          <!-- Step 5: contact -->
+          <fieldset class="form-block">
+            <legend><span class="step-no">5</span><span>怎么联系您</span><small>用于门店确认</small></legend>
+            <div class="contact-grid">
+              <label class="field">
+                <span>您的称呼</span>
+                <input id="guestName" name="guestName" type="text" autocomplete="name" maxlength="20" placeholder="例如：王女士" required>
+              </label>
+              <label class="field">
+                <span>手机号</span>
+                <input id="guestPhone" name="guestPhone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="11" placeholder="11 位手机号" required>
+              </label>
+            </div>
+            <label class="field field-note">
+              <span>还有什么想告诉我们的？<small>选填</small></span>
+              <textarea id="guestNote" name="guestNote" rows="3" maxlength="200" placeholder="例如：人均预算、忌口、蛋糕/布置想法、是否需要连台…"></textarea>
+              <span class="char-count"><span id="noteCount">0</span>/200</span>
+            </label>
+            <p class="field-error" id="contactError" role="alert" hidden>请填写称呼和正确的 11 位手机号</p>
+          </fieldset>
+
+          <div class="booking-review" aria-live="polite">
+            <div class="review-left">
+              <span class="review-label">您的意向</span>
+              <strong id="bookingSummary">常营华联店 · 明天 18:00 · 8 位</strong>
+            </div>
+            <span class="review-status">待门店确认</span>
+          </div>
+
+          <button class="btn btn-submit" id="submitBtn" type="submit">
+            <span>生成预约意向单</span>
+            <span class="btn-sub-icon" aria-hidden="true">→</span>
+          </button>
+          <p class="form-fineprint">提交后生成预约意向单，复制发给门店确认。门店确认后，包间才正式保留；定金、低消与布置以门店说明为准。</p>
+        </form>
+      </section>
+
+      <!-- Interlude -->
+      <section class="interlude" aria-label="麦家小馆的聚餐时光">
+        <div class="interlude-bg" aria-hidden="true"></div>
+        <div class="interlude-veil" aria-hidden="true"></div>
+        <div class="interlude-content">
+          <p class="interlude-kicker">一桌热气 · 一间包间</p>
+          <blockquote>“把想见的人约齐，<br>好好吃一顿饭。”</blockquote>
+          <p class="interlude-sub">烤串上桌，精酿起泡。聊聊近况，也订下下一次见面。</p>
+        </div>
+        <p class="hero-credit interlude-credit">门店氛围参考图</p>
+      </section>
+
+      <!-- Occasions -->
+      <section class="section occasions" aria-labelledby="occasions-title">
+        <div class="section-head">
+          <p class="eyebrow"><span>03</span> 都是值得认真坐下来的一餐</p>
+          <h2 id="occasions-title">哪一种局，<br><em>都给你留一间。</em></h2>
+        </div>
+        <div class="occasion-grid">
+          <article class="occasion-card">
+            <span class="occasion-no">A</span>
+            <h3>老友小聚</h3>
+            <p>不用赶场，不被打扰。<br>把近况慢慢聊完。</p>
+          </article>
+          <article class="occasion-card">
+            <span class="occasion-no">B</span>
+            <h3>家人团圆</h3>
+            <p>长辈坐得舒服，孩子也有照应。<br>热菜热饭，齐齐整整。</p>
+          </article>
+          <article class="occasion-card">
+            <span class="occasion-no">C</span>
+            <h3>生日与纪念</h3>
+            <p>提前说一声想要的氛围，<br>其他细节一起商量。</p>
+          </article>
+          <article class="occasion-card">
+            <span class="occasion-no">D</span>
+            <h3>团建与宴请</h3>
+            <p>人数多也不慌。<br>需要连台，提前沟通更稳妥。</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Notice -->
+      <section class="section notice" aria-labelledby="notice-title">
+        <div class="notice-card">
+          <div class="notice-heading">
+            <p class="eyebrow"><span>04</span> 预订前，请先看一眼</p>
+            <h2 id="notice-title">预订说明</h2>
+          </div>
+          <ol class="notice-list">
+            <li><span>01</span><p><strong>提交 ≠ 预订成功。</strong>本页生成的是预约意向单，请复制发给门店；门店确认后，包间才正式保留。</p></li>
+            <li><span>02</span><p><strong>包间按人数与当日余量安排。</strong>包间偏好、连台与具体房间以门店最终确认为准。</p></li>
+            <li><span>03</span><p><strong>低消、定金与布置，门店会在确认时说明。</strong>本页不收取任何费用。</p></li>
+            <li><span>04</span><p><strong>行程有变，请尽早联系门店。</strong>周末及夜宵时段包间较紧俏，建议提早预订；能否调整以门店答复为准。</p></li>
+          </ol>
+          <p class="notice-tip">温馨提示：菜品、营业时段与门店活动以门店现场及官方说明为准；页面图片为聚餐氛围参考。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <div class="foot-brand">
+        <span class="brand-seal" aria-hidden="true">麦</span>
+        <div>
+          <strong>麦家小馆</strong>
+          <p>鲜羊肉烧烤 · 西北名吃 · 精酿</p>
+        </div>
+      </div>
+      <p class="foot-stores">常营华联店 · 苏州街店 · 通州保利店</p>
+      <div class="foot-actions">
+        <button class="text-btn" id="shareFoot" type="button">分享给朋友</button>
+        <span aria-hidden="true">·</span>
+        <a class="text-btn" href="#booking">预订包间</a>
+      </div>
+      <p class="foot-copy">好时光，值得一间包间。</p>
+    </footer>
+  </div>
+
+  <!-- Sticky mobile actions -->
+  <div class="sticky-bar" id="stickyBar" aria-label="快捷操作">
+    <div class="sticky-info">
+      <span>包间预订</span>
+      <strong id="stickySummary">常营华联店 · 8 位</strong>
+    </div>
+    <a class="sticky-book" href="#booking">去预订 <span aria-hidden="true">→</span></a>
+    <button class="sticky-share" id="shareSticky" type="button" aria-label="分享给朋友">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.8 7.2M12 3l4.2 4.2M5 12.5v6a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>
+    </button>
+  </div>
+
+  <!-- Success dialog -->
+  <div class="modal-layer" id="successModal" hidden>
+    <div class="modal-backdrop" data-close="success"></div>
+    <section class="modal success-modal" role="dialog" aria-modal="true" aria-labelledby="successTitle" tabindex="-1">
+      <button class="modal-close" type="button" data-close="success" aria-label="关闭">×</button>
+      <div class="success-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22"/><path d="m14 24.5 6.8 6.8L34.5 17"/></svg>
+      </div>
+      <p class="modal-kicker">预约意向单 · 待门店确认</p>
+      <h2 id="successTitle">预约信息已生成</h2>
+      <p class="success-lead">请把下面的预约信息发给门店确认。<br><strong>门店确认后，包间才正式保留。</strong></p>
+
+      <div class="ticket" id="bookingTicket">
+        <div class="ticket-top">
+          <div>
+            <span class="ticket-label">意向门店</span>
+            <strong id="ticketStore">常营华联店</strong>
+          </div>
+          <code id="ticketCode">MJ-0000</code>
+        </div>
+        <dl class="ticket-list">
+          <div><dt>到店时间</dt><dd id="ticketTime">—</dd></div>
+          <div><dt>用餐人数</dt><dd id="ticketPeople">—</dd></div>
+          <div><dt>包间 / 主题</dt><dd id="ticketPref">—</dd></div>
+          <div><dt>联系人</dt><dd id="ticketContact">—</dd></div>
+          <div><dt>提前准备</dt><dd id="ticketExtras">—</dd></div>
+          <div><dt>门店地址</dt><dd id="ticketAddress">—</dd></div>
+        </dl>
+        <p class="ticket-note" id="ticketNote" hidden></p>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-submit" id="copyBooking" type="button">复制预约信息 <span aria-hidden="true">→</span></button>
+        <a class="btn btn-outline" id="ticketNav" href="#" target="_blank" rel="noopener">打开高德导航</a>
+      </div>
+      <p class="success-tip">在微信里：复制后返回聊天，粘贴发送给门店伙伴即可。</p>
+      <button class="link-btn success-edit" id="editBooking" type="button">返回修改</button>
+    </section>
+  </div>
+
+  <!-- Share dialog -->
+  <div class="modal-layer" id="shareModal" hidden>
+    <div class="modal-backdrop" data-close="share"></div>
+    <section class="modal share-modal" role="dialog" aria-modal="true" aria-labelledby="shareTitle" tabindex="-1">
+      <button class="modal-close" type="button" data-close="share" aria-label="关闭">×</button>
+      <p class="modal-kicker">把这一页转给想约的人</p>
+      <h2 id="shareTitle">一起找个时间，<br>坐下来吃顿饭。</h2>
+      <p class="share-lead">转发本页链接，朋友就能看到<strong>三家门店地址、导航</strong>和可预订的时段。</p>
+
+      <div class="share-card">
+        <div class="share-card-qr">
+          <img id="shareQr" src="assets/qr.png" alt="扫码打开麦家小馆包间预订" width="136" height="136">
+        </div>
+        <div class="share-card-text">
+          <strong>麦家小馆 · 包间预订</strong>
+          <span>北区三店 · 15 分钟一档</span>
+          <small>长按识别二维码，或复制链接</small>
+        </div>
+      </div>
+
+      <div class="share-link-row">
+        <input id="shareLinkInput" type="text" readonly aria-label="页面链接">
+        <button class="btn btn-dark btn-sm" id="copyShareLink" type="button">复制链接</button>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ember" id="nativeShare" type="button">转发给朋友</button>
+        <button class="btn btn-outline" id="copyInvite" type="button">复制邀请文案</button>
+      </div>
+      <p class="success-tip">微信内可点右上角「···」→「发送给朋友」。</p>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">请开启 JavaScript 以填写预订表单。门店地址：常营华联店（朝阳区朝阳北路17号华联常营购物中心西区1层）；苏州街店（海淀区苏州街3号大恒科技大厦一层底商）；通州保利店（通州区新华北路与永顺南街交叉口东北角）。</div>
+  </noscript>
+  <script src="app.js"></script>
+</body>
+</html>
