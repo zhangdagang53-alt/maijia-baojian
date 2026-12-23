@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1080, initial-scale=1">
+  <title>麦家小馆 · 包间预订海报</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: #c9c1b3; }
+    body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; color: #18211c; }
+    .poster {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #f5efe4;
+    }
+    .photo {
+      position: relative;
+      height: 800px;
+      overflow: hidden;
+      color: #fffdf8;
+      background: #12241c;
+      isolation: isolate;
+    }
+    .photo-bg {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background: url("assets/hero-fire.webp") center 48% / cover no-repeat;
+      transform: scale(1.02);
+      filter: saturate(.95);
+    }
+    .photo::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(180deg, rgba(8, 16, 12, .6) 0%, rgba(8, 16, 12, .12) 30%, rgba(8, 16, 12, .35) 58%, rgba(8, 16, 12, .93) 100%),
+        radial-gradient(90% 80% at 100% 100%, rgba(207, 90, 46, .25), transparent 60%);
+    }
+    .photo::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      opacity: .16;
+      mix-blend-mode: soft-light;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E");
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 58px 64px 0;
+    }
+    .brand-seal {
+      display: grid;
+      place-items: center;
+      width: 72px;
+      height: 72px;
+      border: 2px solid rgba(240, 210, 162, .7);
+      border-radius: 50%;
+      color: #f0d2a2;
+      font-family: "Songti SC", "STSong", serif;
+      font-size: 40px;
+      line-height: 1;
+      background: rgba(18, 36, 28, .24);
+    }
+    .brand-text strong { display: block; font-family: "Songti SC", "STSong", serif; font-size: 32px; font-weight: 600; letter-spacing: .12em; line-height: 1.2; }
+    .brand-text small { display: block; margin-top: 10px; font-size: 12px; letter-spacing: .28em; opacity: .68; }
+
+    .photo-body { position: absolute; left: 64px; right: 64px; bottom: 70px; }
+    .kicker {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: #f0d2a2;
+      font-size: 22px;
+      letter-spacing: .22em;
+      margin-bottom: 28px;
+    }
+    .kicker i { display: block; width: 48px; height: 2px; background: #ddb477; }
+    .photo h1 {
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+      font-size: 116px;
+      font-weight: 600;
+      line-height: 1.17;
+      letter-spacing: .01em;
+      text-shadow: 0 8px 44px rgba(0, 0, 0, .28);
+    }
+    .photo h1 em { font-style: normal; color: #f0d2a2; }
+    .photo-sub { margin-top: 30px; font-size: 25px; line-height: 1.8; color: rgba(255, 252, 244, .8); letter-spacing: .08em; }
+    .photo-seal {
+      position: absolute;
+      top: 172px;
+      right: 70px;
+      width: 108px;
+      height: 132px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      border: 2px solid rgba(240, 210, 162, .46);
+      color: #f0d2a2;
+      background: rgba(18, 36, 28, .16);
+      transform: rotate(4deg);
+      font-family: "Songti SC", "STSong", serif;
+    }
+    .photo-seal span { font-size: 56px; line-height: 1; }
+    .photo-seal small { font-size: 15px; line-height: 1.3; letter-spacing: .12em; text-align: center; }
+    .photo-credit { position: absolute; right: 54px; bottom: 25px; font-size: 15px; color: rgba(255, 252, 244, .38); letter-spacing: .06em; }
+
+    .paper {
+      position: relative;
+      height: 1120px;
+      padding: 60px 64px 50px;
+      background:
+        radial-gradient(80% 70% at 100% 0%, rgba(221, 180, 119, .25), transparent 60%),
+        #f5efe4;
+      overflow: hidden;
+    }
+    .paper::after {
+      content: "麦";
+      position: absolute;
+      right: -26px;
+      bottom: -100px;
+      font-family: "Songti SC", "STSong", serif;
+      font-size: 430px;
+      line-height: 1;
+      color: rgba(24, 33, 28, .035);
+      pointer-events: none;
+    }
+    .paper-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; position: relative; z-index: 1; }
+    .paper-kicker { color: #a04b29; font-size: 18px; letter-spacing: .18em; margin-bottom: 14px; }
+    .paper h2 { font-family: "Songti SC", "STSong", serif; font-size: 58px; font-weight: 600; line-height: 1.3; letter-spacing: .02em; }
+    .paper h2 em { font-style: normal; color: #b3441d; }
+    .paper-note { text-align: right; font-size: 18px; line-height: 1.75; color: #6f756b; letter-spacing: .05em; white-space: nowrap; }
+
+    .stores { list-style: none; margin-top: 34px; position: relative; z-index: 1; }
+    .store { display: flex; align-items: flex-start; gap: 24px; padding: 22px 0; border-top: 1px solid rgba(24, 33, 28, .13); }
+    .store:last-child { border-bottom: 1px solid rgba(24, 33, 28, .13); }
+    .store-no { flex: 0 0 42px; padding-top: 4px; font-family: Georgia, serif; font-size: 19px; color: #b3441d; letter-spacing: .05em; }
+    .store-main { flex: 1; display: flex; align-items: baseline; justify-content: space-between; gap: 20px; }
+    .store h3 { font-family: "Songti SC", "STSong", serif; font-size: 40px; font-weight: 600; letter-spacing: .03em; line-height: 1.2; white-space: nowrap; }
+    .store p { max-width: 610px; font-size: 21px; line-height: 1.65; color: #4e574e; text-align: right; }
+    .store p small { display: block; margin-top: 4px; font-size: 16px; color: #7a7d73; letter-spacing: .02em; }
+
+    .bottom { position: absolute; left: 64px; right: 64px; bottom: 46px; display: flex; align-items: center; gap: 30px; z-index: 1; }
+    .qr-wrap { width: 196px; height: 196px; flex: none; padding: 10px; border-radius: 14px; background: #fffdf8; box-shadow: 0 12px 30px rgba(30, 25, 16, .07); }
+    .qr-wrap img { width: 100%; height: 100%; display: block; }
+    .bottom-text { flex: 1; }
+    .bottom-text .lead { font-family: "Songti SC", "STSong", serif; font-size: 42px; font-weight: 600; letter-spacing: .04em; line-height: 1.3; }
+    .bottom-text .desc { margin-top: 12px; color: #62695f; font-size: 21px; line-height: 1.7; letter-spacing: .02em; }
+    .bottom-text .tag {
+      display: inline-block;
+      margin-top: 13px;
+      padding: 6px 14px;
+      border: 1px solid rgba(24, 33, 28, .28);
+      border-radius: 999px;
+      color: #273e31;
+      font-size: 16px;
+      letter-spacing: .06em;
+    }
+    .bottom-tip { position: absolute; left: 64px; right: 64px; bottom: 17px; font-size: 14px; color: #8e9288; letter-spacing: .03em; z-index: 1; }
+  </style>
+</head>
+<body>
+  <div class="poster" id="poster">
+    <section class="photo">
+      <div class="photo-bg"></div>
+      <div class="brand-row">
+        <span class="brand-seal">麦</span>
+        <div class="brand-text">
+          <strong>麦家小馆</strong>
+          <small>MAIJIA · PRIVATE TABLE</small>
+        </div>
+      </div>
+      <div class="photo-seal"><span>麦</span><small>家常<br>人情</small></div>
+      <div class="photo-body">
+        <p class="kicker"><i></i>北区三店 · 包间预订</p>
+        <h1>好时光，<br>值得一间<em>包间</em>。</h1>
+        <p class="photo-sub">鲜羊肉烧烤 · 西北名吃 · 精酿<br>朋友小聚，家人团圆，把想见的人约齐。</p>
+      </div>
+      <p class="photo-credit">图片为聚餐氛围参考</p>
+    </section>
+
+    <section class="paper">
+      <div class="paper-top">
+        <div>
+          <p class="paper-kicker">北区三店 · 就近入席</p>
+          <h2>想订哪家，<em>扫这里。</em></h2>
+        </div>
+        <p class="paper-note">15 分钟一档<br>门店确认留包</p>
+      </div>
+
+      <ul class="stores">
+        <li class="store">
+          <span class="store-no">01</span>
+          <div class="store-main">
+            <h3>常营华联店</h3>
+            <p>朝阳区朝阳北路17号<br>华联常营购物中心西区1层<small>地铁6号线常营站</small></p>
+          </div>
+        </li>
+        <li class="store">
+          <span class="store-no">02</span>
+          <div class="store-main">
+            <h3>苏州街店</h3>
+            <p>海淀区苏州街3号<br>大恒科技大厦一层底商<small>地铁10号线苏州街站</small></p>
+          </div>
+        </li>
+        <li class="store">
+          <span class="store-no">03</span>
+          <div class="store-main">
+            <h3>通州保利店</h3>
+            <p>通州区新华北路与永顺南街<br>交叉口东北角<small>导航搜「麦家小馆通州保利店」</small></p>
+          </div>
+        </li>
+      </ul>
+
+      <div class="bottom">
+        <div class="qr-wrap"><img src="assets/qr.png" alt="麦家小馆包间预订二维码"></div>
+        <div class="bottom-text">
+          <p class="lead">长按识别 · 选店预订</p>
+          <p class="desc">选门店、日期、人数和到店时间<br>提交预约意向，门店确认留包</p>
+          <span class="tag">三店地址 / 一键导航 / 预订入口</span>
+        </div>
+      </div>
+      <p class="bottom-tip">提交为预约意向，门店确认后包间正式保留 · 营业时段与包间安排以门店当日情况为准</p>
+    </section>
+  </div>
+</body>
+</html>

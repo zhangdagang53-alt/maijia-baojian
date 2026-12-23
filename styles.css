@@ -1004,6 +1004,7 @@ em { font-style: normal; }
 .share-modal .modal-actions { flex-direction: row; }
 .share-modal .modal-actions .btn { flex: 1; }
 .share-modal .modal-actions .btn-ember { min-height: 46px; }
+.share-poster-link { display: block; width: fit-content; margin: 13px auto 0; }
 
 /* ---------- Toast & misc ---------- */
 

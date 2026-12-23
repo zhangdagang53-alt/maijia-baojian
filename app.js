@@ -401,7 +401,7 @@
       b.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
     el.peopleHint.textContent = state.people < 6
-      ? '包间建议 6 人起；6 人以下会按当日包间余量尽力安排。'
+      ? '包间数量有限，6 人以下会按当日余量尽力安排；人数较多可备注连台。'
       : '包间按人数与当日余量安排；需要连台请在备注中说明。';
     updateSummary();
   }
